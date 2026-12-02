@@ -32,6 +32,12 @@ Top to bottom, filling the block it is placed in, on the theme's `chrome`:
 
 ## How it behaves
 
+- **Sub-agents:** terminals whose `parent` is a tab's terminal (started with
+  `hc run` from inside it) hang under that tab one level deeper on tree
+  lines, and theirs under them; only live ones. Their status counts toward
+  the tab: a blocked sub-agent makes the project say "Needs you". Click one
+  with a tab to focus it; one without opens `terminal.peek`. They come from
+  `terminals()` and count in the agent total.
 - **Status marks:** working is the spinning ring (`spinner.svg`, 900ms per
   turn, `working`); blocked is a 14px `!` chip in `blocked` on a 26-alpha
   `blocked` fill; done is a 7px `done` dot; idle is a 7px ring in `idle`.
@@ -90,4 +96,5 @@ Top to bottom, filling the block it is placed in, on the theme's `chrome`:
   folded after a reload.
 - Hovering a header and clicking `+` opens a new Claude tab in that folder,
   and it appears under the same header.
+- A planner that started a developer and a qa shows both under its tab.
 - `herdr-app check mods/project-tree` passes.

@@ -1,6 +1,6 @@
 # herdr-project-tree
 
-A [Herdr](https://herdr.dev) sidebar mod: agents grouped by project folder, each tab hanging off its project as a tree, with live status and a "Needs you" flag.
+A [Herdr](https://herdr.dev) sidebar mod: agents grouped by project folder, each tab hanging off its project as a tree, the sub-agents a tab started (planner → developer → qa) nested under it, with live status and a "Needs you" flag.
 
 ![Project Tree](preview.png)
 
@@ -18,6 +18,7 @@ A [Herdr](https://herdr.dev) sidebar mod: agents grouped by project folder, each
 ## Use
 
 - Click a row to jump to that agent; click a project to fold it.
+- Click a sub-agent to show its tab, or peek at it when it has none.
 - Hover a project and press `+` for a new Claude in that folder.
 - The folder icon at the top adds a project.
 
