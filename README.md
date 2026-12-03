@@ -2,6 +2,8 @@
 
 A [Herdr](https://herdr.dev) sidebar mod: agents grouped by project folder, each tab hanging off its project as a tree, the sub-agents a tab started (planner → developer → qa) nested under it, with live status and a "Needs you" flag.
 
+It has no colors of its own: text, lines and status use your Herdr theme's colors, and each project's letter tile takes one of the theme's ANSI colors (blue, green, magenta, cyan, yellow; never red, which means "needs you"), so it fits any theme, light or dark.
+
 ![Project Tree](preview.png)
 
 ## Install

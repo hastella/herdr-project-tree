@@ -18,9 +18,9 @@ Top to bottom, filling the block it is placed in, on the theme's `chrome`:
   agent. On the right, a folder-plus icon (14px).
 - **One group per project folder**, in space order:
   - **Project header** (32px, 8px radius, 4px top margin): an 18px tile with
-    the name's first letter, bold 10.5px, in one of seven colors picked by a
-    hash of the folder (`#5b7fd6 #3fa46a #8b6cd9 #2a9d8f #e07a4f #c2569b
-    #5f7891`), tile background the same color at `2e` alpha; the project
+    the name's first letter, bold 10.5px, in a theme color picked by a hash
+    of the folder (`ansi4 ansi2 ansi5 ansi6 ansi3 ansi12 ansi10 ansi13
+    ansi14` from `theme()`, never red; `accent` if none), tile background the same color at `2e` alpha; the project
     name (13.5px, medium, `foreground`); the tab count (11px, `accent`); a
     chevron (down when open, right when folded). The project holding the
     shown space has a `selected` background.
